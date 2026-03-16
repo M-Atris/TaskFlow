@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{FBA45FF5-6F37-448D-9A76-4F87E9F724C6}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>ToDoList</RootNamespace>
+    <AssemblyName>ToDoList</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="clsAnimation.cs" />
+    <Compile Include="clsTags.cs" />
+    <Compile Include="clsTasks.cs" />
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmGetStarted.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmGetStarted.Designer.cs">
+      <DependentUpon>frmGetStarted.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmSettings.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmSettings.Designer.cs">
+      <DependentUpon>FrmSettings.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmTaskInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmTaskInfo.Designer.cs">
+      <DependentUpon>FrmTaskInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Resources\frmInfoBtn.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Resources\frmInfoBtn.Designer.cs">
+      <DependentUpon>frmInfoBtn.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmGetStarted.resx">
+      <DependentUpon>frmGetStarted.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmSettings.resx">
+      <DependentUpon>FrmSettings.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmTaskInfo.resx">
+      <DependentUpon>FrmTaskInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\frmInfoBtn.resx">
+      <DependentUpon>frmInfoBtn.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Checked.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\01_For Panel.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\02_For Panel.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\01_RightBox_true.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\01_RightBox_Un.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\blueShape.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\02_Shap For tag bar1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Complete.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Home %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Personal.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Work.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\All Tasks.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Designers Studio_effects_vi3d12s3 %2820%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Designer Studio_effects_vid1 %2834%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Designer Studio_effects_vid1 %2832%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Designer Studio_effects_vid1 %286%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Camera.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Gamal.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Gun.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Gym.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Helal.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Plane.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Earth.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1Earth.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\El3dl.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Error.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Shep.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Prison.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\3dBlue.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\3dWhite.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pngtree-greek-sculpture-david-png-image_11999331-removebg-preview.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Grey.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1Designer Studio_effects_vid1 %2855%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Designer Studio_effects_vi3d123 %2820%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SearchIcon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1Designer Studio_effects_vid1 %2814%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\11Designer Studio_effects_vid1 %2814%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Designer Studio_effects_vid1 %2815%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\TaskFlowIcon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Designer Studio_effects_vi3d12s3 %2820%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\GoogleBtn.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\AppleBtn.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\avatar %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\avatar %282%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\avatar.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\boy.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\girl.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\man.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\manager.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mother.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\people.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\profile.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\user.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\woman.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\New Project.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SettingBtn.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\See.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Hiddin.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\New Project1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\New Project %282%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Lock.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Email.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Avatars.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
